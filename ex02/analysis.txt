@@ -1,0 +1,28 @@
+1. NOTICE PERIOD IN THE LEASE
+The lease requires a notice period of three (3) months (lease article 6.1).
+This contractual period is subject to the mandatory provisions of the Housing Code (Article L-210).
+
+2. REDUCED NOTICE PERIOD
+- Possible: yes
+- Reason(s):
+  1. The flat is in Light City, which is listed as a high-demand rental area in the appendix of the Housing Code.
+  2. I am relocated by my employer: Lumio is moving its headquarters to Magrathea and I am moving with the company.
+  The reduced notice period is one month. I must state the reason in my notice letter and attach proof when sending it, otherwise the three-month period applies.
+- Article(s) of the Housing Code: Article L-213, points 1° and 2° (and its appendix of high-demand rental areas).
+
+3. EARLIEST DEPARTURE
+- Letter sent: today
+- Estimated receipt by the landlord: in 3 days
+- Earliest possible departure: in about 1 month and 3 days (around 34 days)
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under Article L-214, the notice period starts on the day the landlord RECEIVES the letter, not the day it is sent. With recorded delivery taking about 3 days, and a one-month notice period under Article L-213, I can leave about 34 days after sending the letter, which fits within my move in 5 weeks (35 days). Under Article L-215, I only owe rent and charges for the notice period. It is tight, so I must send the letter today by recorded delivery with acknowledgement of receipt, with proof attached.
+
+4. FORBIDDEN CLAUSES
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | Rent must be paid by direct debit only. | Article L-220(a) |
+| Article 4.2 | Late payment penalty of 10% of the rent per week of delay. | Article L-220(b) |
+| Article 7.5 | Keeping any pet in the home is forbidden. | Article L-220(c) |
+| Article 7.3 | The tenant must insure the home exclusively with VOGON INSURANCE, chosen by the landlord. | Article L-220(d) |
+
+These clauses are deemed unwritten and have no effect; the rest of the lease continues to apply (Article L-220).

@@ -1,0 +1,23 @@
+MESSAGE 1
+- Tool used: ChatGPT
+- Original prompt: write me an email for my boss
+- Result: The AI did not write an email. It asked me what the purpose was and listed possible options (meeting request, update, leave...), because the prompt had no context.
+- Improved prompt: I'm a project manager at Lumio, a 40-person company that makes lamps. Lumio is moving its headquarters from Light City (Ursa Minor Beta) to the planet Magrathea, and I've decided to move with the company in 5 weeks. Write an email to my manager, Marek, asking him how the move will work: the exact date and time of the move, what each employee needs to prepare, what the company covers (moving costs, travel, housing...). Tone: professional but friendly. Length: under 150 words. Format: a subject line + the email body, ready to send.
+- Result: A clear, ready-to-send email to Marek asking the three specific questions about the move, with a professional and friendly tone. It forgot the subject line and signed without a name, so I need to check and fix it before sending.
+- What made the difference: Giving the AI context (who I am, my situation), a clear goal, constraints and a format turned a vague request into a specific, usable email.
+
+MESSAGE 2
+- Tool used: ChatGPT
+- Original prompt: dinner idea
+- Result: A generic list of 6 random dishes (chicken alfredo, shawarma, burger, pizza...) with pictures, then questions about what I want, because it knew nothing about me, my household or my time.
+- Improved prompt: I live with my partner and our 2 children (aged 9 and 6), so we are 4 at the table. We are moving to another planet in 5 weeks, the flat is full of moving boxes, and I have very little time and energy in the evenings. Suggest 3 dinner ideas for tonight that: take 20 minutes maximum to prepare, use simple ingredients and as few pots/pans as possible, are kid-friendly (not spicy). Format: a short list, with for each idea: the dish name, the main ingredients, the preparation time, and 3 quick steps.
+- Result: 3 kid-friendly dinners for 4 people (chicken quesadillas, one-pot tomato pasta, mini pizza toast), each under 20 minutes with ingredients and 3 steps, plus a recommendation for tonight. Exactly the format I asked for.
+- What made the difference: Describing my household, my lack of time and the children's needs, plus asking for a clear format, gave me realistic dinners I can actually cook tonight instead of random ideas.
+
+MESSAGE 3
+- Tool used: ChatGPT
+- Original prompt: explain pensions
+- Result: A long, adult-level explanation with tables, types of pensions and a salary example, linked to Jordan's social security system. Correct but too technical, and not adapted to anyone in particular.
+- Improved prompt: My 9-year-old child is asking me why their grandmother doesn't work any more. I want to use this question to explain what a pension is. Explain pensions in a way a 9-year-old can understand: use simple words and a fun everyday comparison (like a piggy bank), no numbers, no technical terms, maximum 6 short sentences. Format: written as if I'm speaking directly to my child.
+- Result: A short, warm 6-sentence explanation using a piggy bank comparison, with no numbers or technical words, that I can say directly to my child.
+- What made the difference: Telling the AI who the explanation is for (a 9-year-old) and why, with clear limits on length and vocabulary, turned a technical lecture into an explanation a child can understand.
