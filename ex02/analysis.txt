@@ -9,6 +9,13 @@ This contractual period is subject to the mandatory provisions of the Housing Co
   2. I am relocated by my employer: Lumio is moving its headquarters to Magrathea and I am moving with the company.
   The reduced notice period is one month. I must state the reason in my notice letter and attach proof when sending it, otherwise the three-month period applies.
 - Article(s) of the Housing Code: Article L-213, points 1° and 2° (and its appendix of high-demand rental areas).
+- Quote of Article L-213:
+  "The notice period is reduced to one month in the following cases:
+   1° the home is located in a high-demand rental area, as listed in the appendix to this title;
+   2° the tenant gets a first job, is relocated by their employer, loses their job, or finds a new job after losing one;
+   [...]
+   A tenant who claims a reduced notice period must state the reason in their notice letter and provide proof of it when sending the letter. Otherwise, the three-month notice period applies."
+  Appendix: "Light City (Ursa Minor Beta)" is listed as a high-demand rental area.
 
 3. EARLIEST DEPARTURE
 - Letter sent: today
